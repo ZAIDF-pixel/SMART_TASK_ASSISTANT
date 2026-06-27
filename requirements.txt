@@ -1,0 +1,15 @@
+fastapi[all]
+uvicorn
+groq
+python-dotenv
+jinja2
+python-multipart
+aiofiles
+dateparser
+textblob
+websocket-client
+asyncio
+requests
+plyer
+gunicorn
+httpx
